@@ -1,0 +1,7 @@
+FROM trinodb/trino:435
+
+
+RUN echo "catalog.management=dynamic" >> /etc/trino/config.properties
+COPY /conf/trino/catalog/gravitino.properties /etc/trino/catalog
+
+
